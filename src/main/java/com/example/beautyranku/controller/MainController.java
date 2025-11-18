@@ -17,4 +17,9 @@ public class MainController {
     public void originOliveScrap() {
        oliveScrapService.originOliveScraper();
     }
+
+    @PostMapping("/review")
+    public void reviewOriginOliveScrap() {
+        oliveScrapService.originReviewScraper();
+    }
 }
